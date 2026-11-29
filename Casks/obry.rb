@@ -1,6 +1,6 @@
 cask "obry" do
-  version "1.3.2"
-  sha256 "7364468f33dc8f1d33f68a956434bc2c61666f41c296cdf3105235d3322e03c0"
+  version "1.4.0"
+  sha256 "a5a4e46729c5aebf309c4818ff7b5e4b27bbc30e7df526ba4a6b0ca0fdaf4490"
 
   url "https://github.com/sneqqy/obry/releases/download/v#{version}/Obry.dmg"
   name "Obry"
