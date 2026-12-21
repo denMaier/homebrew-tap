@@ -1,6 +1,6 @@
 cask "learnharness" do
-  version "0.9.2"
-  sha256 "184e160ea83227254a1a79f3b27ad33592b89c15666d5588537d0239ae83dbb7"
+  version "0.9.3"
+  sha256 "4b3f01a8df8b4c36e399b21efdbe59d4349dbde83c46272f3da093e13fce0b7d"
 
   url "https://github.com/amosblomqvist/learnharness/releases/download/v#{version}/LearnHarness-#{version}-arm64.dmg"
   name "LearnHarness"
